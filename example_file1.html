@@ -20,6 +20,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -107,7 +142,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./example_file1.html">Title of section</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./example_file1.html">Previewing in VSCode</a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -134,7 +169,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./example_file1.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Title of section</span></a>
+ <span class="menu-text">Previewing in VSCode</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -153,7 +188,10 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#title-of-section" id="toc-title-of-section" class="nav-link active" data-scroll-target="#title-of-section">Title of section</a></li>
+  <li><a href="#previewing-in-vscode" id="toc-previewing-in-vscode" class="nav-link active" data-scroll-target="#previewing-in-vscode">Previewing in VSCode</a>
+  <ul class="collapse">
+  <li><a href="#useful-syntax-for-coding" id="toc-useful-syntax-for-coding" class="nav-link" data-scroll-target="#useful-syntax-for-coding">Useful syntax for coding</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -163,14 +201,24 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<section id="title-of-section" class="level2">
-<h2 class="anchored" data-anchor-id="title-of-section">Title of section</h2>
+<section id="previewing-in-vscode" class="level2">
+<h2 class="anchored" data-anchor-id="previewing-in-vscode">Previewing in VSCode</h2>
 <ul>
-<li><p>This is where the contents of the file goes.</p></li>
-<li><p>ctrl + shift + k to preview file (requires quarto VS code extension).</p></li>
+<li><p>Navigate to Extensions page in VSCode and install the verified Quarto extension</p></li>
+<li><p>ctrl + shift + k to preview the project - a second screen should appear with the preview.</p></li>
+<li><p>That’s pretty much it honestly. You can play with the settings in _quarto.yml to change how the webpage looks.</p></li>
+</ul>
+<section id="useful-syntax-for-coding" class="level3">
+<h3 class="anchored" data-anchor-id="useful-syntax-for-coding">Useful syntax for coding</h3>
+<ul>
+<li><pre> ` inline code ` </pre>
+<p>which renders as, e .g <code>'hello world'</code></p></li>
+<li><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">'hello world'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>which makes a code block of Python code with correct syntax highlighting. Currently, this ran by setting eval:true in the .yaml file. Syntax highlighting for many languages are supported, including bash and yaml (useful for terminal commands and GitHub actions).</p></li>
 </ul>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
