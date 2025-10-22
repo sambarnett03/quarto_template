@@ -1,8 +1,0 @@
-## Title of section
-
-- This is where the contents of the file goes.
-
-- ctrl + shift + k to preview file (requires quarto VS code extension).
-
-
-

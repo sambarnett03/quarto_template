@@ -1,0 +1,53 @@
+[
+  {
+    "objectID": "example_file1.html",
+    "href": "example_file1.html",
+    "title": "My Lecture Notes",
+    "section": "",
+    "text": "This is where the contents of the file goes.\nctrl + shift + k to preview file (requires quarto VS code extension).",
+    "crumbs": [
+      "Home",
+      "Title of section"
+    ]
+  },
+  {
+    "objectID": "example_file1.html#title-of-section",
+    "href": "example_file1.html#title-of-section",
+    "title": "My Lecture Notes",
+    "section": "",
+    "text": "This is where the contents of the file goes.\nctrl + shift + k to preview file (requires quarto VS code extension).",
+    "crumbs": [
+      "Home",
+      "Title of section"
+    ]
+  },
+  {
+    "objectID": "example_file2.html",
+    "href": "example_file2.html",
+    "title": "My Lecture Notes",
+    "section": "",
+    "text": "Detailed instructions here: https://quarto.org/docs/publishing/github-pages.html\nUncomment the output-dir: docs line in the _quarto.yml file. This will redirect the files that quarto produces into a docs folder, which GitHub will use for hosting\nMake current repo a git repository and push to github. Note the .nojekyll file which tells GitHub not to host website using GitHub’s standard software. Also note .gitignore file, which stops unecessary files being pushed.\nCreate a second branch from main called gh-pages and push to GitHub.\nGo to the GitHub page for your repo, go to Settings -&gt; Pages, and set Source to Deploy from a branch, and Branch to gh-pages, /root.\nFinally, go to the root directory of the main branch on your local and type quarto publish gh-pages.\nHopefully should all work, may take a few minutes but your website should appear at https://username.github.io/reponame/",
+    "crumbs": [
+      "Home",
+      "Instructions for hosting"
+    ]
+  },
+  {
+    "objectID": "example_file2.html#instructions-for-hosting",
+    "href": "example_file2.html#instructions-for-hosting",
+    "title": "My Lecture Notes",
+    "section": "",
+    "text": "Detailed instructions here: https://quarto.org/docs/publishing/github-pages.html\nUncomment the output-dir: docs line in the _quarto.yml file. This will redirect the files that quarto produces into a docs folder, which GitHub will use for hosting\nMake current repo a git repository and push to github. Note the .nojekyll file which tells GitHub not to host website using GitHub’s standard software. Also note .gitignore file, which stops unecessary files being pushed.\nCreate a second branch from main called gh-pages and push to GitHub.\nGo to the GitHub page for your repo, go to Settings -&gt; Pages, and set Source to Deploy from a branch, and Branch to gh-pages, /root.\nFinally, go to the root directory of the main branch on your local and type quarto publish gh-pages.\nHopefully should all work, may take a few minutes but your website should appear at https://username.github.io/reponame/",
+    "crumbs": [
+      "Home",
+      "Instructions for hosting"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "This is the homepage of the website",
+    "section": "",
+    "text": "Course Overview\nThis acts as the homepage for the website."
+  }
+]

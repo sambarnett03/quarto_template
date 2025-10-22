@@ -1,7 +1,0 @@
----
-title: "This is the homepage of the website"
----
-
-# Course Overview
-This acts as the homepage for the website.
-
