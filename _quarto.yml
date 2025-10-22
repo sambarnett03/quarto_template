@@ -1,0 +1,27 @@
+project:
+  type: website
+  output-dir: docs    # Used when hosting website
+
+website:
+  title: "My Lecture Notes"
+  navbar:
+    left:
+      - text: "Home"
+        href: index.qmd
+  sidebar:
+    style: "docked"
+    search: true
+    contents: auto    # this auto finds the .qmd files
+
+execute:
+  eval: false
+  
+format:
+  html:
+    code-fold: true
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    code-copy: true
+    number-sections: false
+    smooth-scroll: true
