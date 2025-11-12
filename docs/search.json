@@ -1,0 +1,53 @@
+[
+  {
+    "objectID": "example_file1.html",
+    "href": "example_file1.html",
+    "title": "My Lecture Notes",
+    "section": "",
+    "text": "Navigate to Extensions page in VSCode and install the verified Quarto extension\nctrl + shift + k to preview the project - a second screen should appear with the preview. Alternatively you can click a button in near the top of the screen next to where the currently open files are listed that looks like a newspaper I guess? When hovered over, it says ‘Preview (ctrl+shift+k)’\nThat’s pretty much it honestly. You can play with the settings in _quarto.yml to change how the webpage looks.\n\n\n\n\n ` inline code ` \nwhich renders as, e .g 'hello world'\nprint('hello world')\nwhich makes a code block of Python code with correct syntax highlighting. Currently, this ran by setting eval:true in the .yaml file. Syntax highlighting for many languages are supported, including bash and yaml (useful for terminal commands and GitHub actions).",
+    "crumbs": [
+      "Home",
+      "Previewing in VSCode"
+    ]
+  },
+  {
+    "objectID": "example_file1.html#previewing-in-vscode",
+    "href": "example_file1.html#previewing-in-vscode",
+    "title": "My Lecture Notes",
+    "section": "",
+    "text": "Navigate to Extensions page in VSCode and install the verified Quarto extension\nctrl + shift + k to preview the project - a second screen should appear with the preview. Alternatively you can click a button in near the top of the screen next to where the currently open files are listed that looks like a newspaper I guess? When hovered over, it says ‘Preview (ctrl+shift+k)’\nThat’s pretty much it honestly. You can play with the settings in _quarto.yml to change how the webpage looks.\n\n\n\n\n ` inline code ` \nwhich renders as, e .g 'hello world'\nprint('hello world')\nwhich makes a code block of Python code with correct syntax highlighting. Currently, this ran by setting eval:true in the .yaml file. Syntax highlighting for many languages are supported, including bash and yaml (useful for terminal commands and GitHub actions).",
+    "crumbs": [
+      "Home",
+      "Previewing in VSCode"
+    ]
+  },
+  {
+    "objectID": "example_file2.html",
+    "href": "example_file2.html",
+    "title": "My Lecture Notes",
+    "section": "",
+    "text": "Detailed instructions here: https://quarto.org/docs/publishing/github-pages.html\nMake current repo a git repository and push to a GitHub repo. To do this, type git init on your local from the project’s root folder. Then navigate to your GitHub account and make a new repo with the same name as your local. Type git add ., followed by git commit -m 'initial commit'. Then follow instructions second set of instructions labelled ‘…or push an existing repository from the command line’. Note the .nojekyll file which tells GitHub not to host website using GitHub’s standard software. Also note .gitignore file, which stops unecessary files being pushed.\nCreate a second branch from main called gh-pages and push to GitHub using git branch gh-pages, followed by git switch gh-pages, and finally git push -u origin gh-pages.\nGo to the GitHub page for your repo, go to Settings -&gt; Pages, and set Source to ‘Deploy from a branch’, and Branch to gh-pages, /root.\nFinally, go to the root directory of the main branch on your local (git switch main) and type quarto publish gh-pages. Follow the prompts in the terminal to complete.\nHopefully should all work, may take a few minutes but your website should appear at https://username.github.io/reponame/. This is linked in the Settings -&gt; Pages on GitHub.\nFor future changes to the website, do all the work in your local main branch, then simply type quarto publish gh-pages as before. No pushes or merges with the gh-pages branch is required.",
+    "crumbs": [
+      "Home",
+      "Instructions for hosting"
+    ]
+  },
+  {
+    "objectID": "example_file2.html#instructions-for-hosting",
+    "href": "example_file2.html#instructions-for-hosting",
+    "title": "My Lecture Notes",
+    "section": "",
+    "text": "Detailed instructions here: https://quarto.org/docs/publishing/github-pages.html\nMake current repo a git repository and push to a GitHub repo. To do this, type git init on your local from the project’s root folder. Then navigate to your GitHub account and make a new repo with the same name as your local. Type git add ., followed by git commit -m 'initial commit'. Then follow instructions second set of instructions labelled ‘…or push an existing repository from the command line’. Note the .nojekyll file which tells GitHub not to host website using GitHub’s standard software. Also note .gitignore file, which stops unecessary files being pushed.\nCreate a second branch from main called gh-pages and push to GitHub using git branch gh-pages, followed by git switch gh-pages, and finally git push -u origin gh-pages.\nGo to the GitHub page for your repo, go to Settings -&gt; Pages, and set Source to ‘Deploy from a branch’, and Branch to gh-pages, /root.\nFinally, go to the root directory of the main branch on your local (git switch main) and type quarto publish gh-pages. Follow the prompts in the terminal to complete.\nHopefully should all work, may take a few minutes but your website should appear at https://username.github.io/reponame/. This is linked in the Settings -&gt; Pages on GitHub.\nFor future changes to the website, do all the work in your local main branch, then simply type quarto publish gh-pages as before. No pushes or merges with the gh-pages branch is required.",
+    "crumbs": [
+      "Home",
+      "Instructions for hosting"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "This is the homepage of the website",
+    "section": "",
+    "text": "Course Overview\nThe index.qmd stores the contents for the homepage of the website."
+  }
+]

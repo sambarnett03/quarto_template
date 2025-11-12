@@ -1,8 +1,21 @@
-## Title of section
+## Previewing in VSCode
 
-- This is where the contents of the file goes.
+- Navigate to Extensions page in VSCode and install the verified Quarto extension
 
-- ctrl + shift + k to preview file (requires quarto VS code extension).
+- ctrl + shift + k to preview the project - a second screen should appear with the preview. Alternatively you can click a button in near the top of the screen next to where the currently open files are listed that looks like a newspaper I guess? When hovered over, it says 'Preview (ctrl+shift+k)'
+
+- That's pretty much it honestly. You can play with the settings in _quarto.yml to change how the webpage looks.
+
+### Useful syntax for coding
+- <pre> ` inline code ` </pre> which renders as, e .g `'hello world'` 
+
+-  ```python
+print('hello world')
+```
+which makes a code block of Python code with correct syntax highlighting. Currently, this ran by setting eval:true in the .yaml file. Syntax highlighting for many languages are supported, including bash and yaml (useful for terminal commands and GitHub actions).
+
+
+
 
 
 
